@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# macOS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local runtime artifacts & secrets
+.env
+.env.*
+retro/*_weekly-retro.md
+packets/
+scratch/
